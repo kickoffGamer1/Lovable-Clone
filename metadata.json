@@ -1,0 +1,7 @@
+{
+  "name": "Lovable Clone",
+  "description": "A web-based AI coding assistant that generates and previews React/HTML web apps in real-time using Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
